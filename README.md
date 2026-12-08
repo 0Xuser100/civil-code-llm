@@ -22,13 +22,14 @@ flowchart LR
         T --> D[SFT set<br/>grounded + abstention]
     end
     subgraph Train
-        D --> Q[QLoRA SFT<br/>TRL + PEFT, 4-bit]
-        Q --> A[LoRA adapter]
+        Q[QLoRA SFT<br/>TRL + PEFT, 4-bit] --> A[LoRA adapter]
     end
     subgraph Serve["vLLM (one GPU)"]
         B[Qwen2.5-3B base<br/>tool calling]
-        A --> L[civil-code adapter]
+        L[civil-code adapter]
     end
+    D --> Q
+    A --> L
     U[User question] --> P[Planner agent<br/>search / get_article] --> B
     P -->|articles| S[Specialist answer] --> L
 ```
