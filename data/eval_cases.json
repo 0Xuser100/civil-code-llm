@@ -1,0 +1,306 @@
+[
+  {
+    "id": 1,
+    "question": "ما هو سن الرشد؟",
+    "expected_articles": [
+      44
+    ],
+    "reference_answer": "سن الرشد هو إحدى وعشرون سنة ميلادية كاملة.",
+    "answerable": true,
+    "key_facts": [
+      "21",
+      "سنة",
+      "الرشد"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "What is the age of majority?",
+    "expected_articles": [
+      44
+    ],
+    "reference_answer": "The age of majority is twenty one years completed according to the Gregorian calendar.",
+    "answerable": true,
+    "key_facts": [
+      "21",
+      "majority"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "متى يعتبر الشخص فاقدا للتمييز؟",
+    "expected_articles": [
+      45
+    ],
+    "reference_answer": "يعتبر من لم يبلغ السابعة فاقدا للتمييز، كما يكون فاقد التمييز بسبب صغر السن أو العته أو الجنون.",
+    "answerable": true,
+    "key_facts": [
+      "7",
+      "فاقد",
+      "التمييز"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "What age is a person considered devoid of discretion?",
+    "expected_articles": [
+      45
+    ],
+    "reference_answer": "A person who has not attained the age of seven is considered devoid of discretion.",
+    "answerable": true,
+    "key_facts": [
+      "7",
+      "discretion"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "ما هي الأهلية الناقصة؟",
+    "expected_articles": [
+      46
+    ],
+    "reference_answer": "تكون الأهلية ناقصة لمن بلغ سن التمييز ولم يبلغ سن الرشد، وكذلك لمن بلغ سن الرشد وكان سفيها أو ذا غفلة.",
+    "answerable": true,
+    "key_facts": [
+      "الأهلية",
+      "ناقصة"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Who has limited legal capacity?",
+    "expected_articles": [
+      46
+    ],
+    "reference_answer": "A person who has reached the age of discretion but has not attained majority, and a person who has attained majority but is a prodigal or an imbecile.",
+    "answerable": true,
+    "key_facts": [
+      "limited",
+      "capacity"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "متى يعتبر الشخص كامل الأهلية لمباشرة حقوقه المدنية؟",
+    "expected_articles": [
+      44
+    ],
+    "reference_answer": "عندما يبلغ الشخص سن الرشد متمتعا بقواه العقلية ولم يحجر عليه.",
+    "answerable": true,
+    "key_facts": [
+      "الرشد",
+      "قواه العقلية",
+      "كامل الأهلية"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "متى يكون الشخص غير قادر على مباشرة حقوقه المدنية بسبب فقد التمييز؟",
+    "expected_articles": [
+      45
+    ],
+    "reference_answer": "إذا كان فاقد التمييز لصغر في السن أو عته أو جنون.",
+    "answerable": true,
+    "key_facts": [
+      "فاقد",
+      "التمييز"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "ماذا يحدث لمن بلغ سن الرشد وكان سفيها أو ذا غفلة؟",
+    "expected_articles": [
+      46
+    ],
+    "reference_answer": "يكون ناقص الأهلية وفقا لما يقرره القانون.",
+    "answerable": true,
+    "key_facts": [
+      "ناقص الأهلية",
+      "سفيها",
+      "غفلة"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "What is the legal capacity of a person who has reached majority?",
+    "expected_articles": [
+      44
+    ],
+    "reference_answer": "A person who has reached majority, possesses their mental faculties, and is not under legal disability has full legal capacity to exercise civil rights.",
+    "answerable": true,
+    "key_facts": [
+      "full",
+      "legal capacity",
+      "majority"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "ما السن الذي يعتبر فيه الشخص فاقدا للتمييز بسبب صغر السن؟",
+    "expected_articles": [
+      45
+    ],
+    "reference_answer": "من لم يبلغ السابعة يعتبر فاقدا للتمييز.",
+    "answerable": true,
+    "key_facts": [
+      "7",
+      "فاقدا للتمييز"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "What happens to a person who reaches majority but is a prodigal?",
+    "expected_articles": [
+      46
+    ],
+    "reference_answer": "The person has limited legal capacity according to the law.",
+    "answerable": true,
+    "key_facts": [
+      "limited",
+      "capacity"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "What is the age of majority under the Gregorian calendar?",
+    "expected_articles": [
+      44
+    ],
+    "reference_answer": "The age of majority is twenty one years completed according to the Gregorian calendar.",
+    "answerable": true,
+    "key_facts": [
+      "21",
+      "Gregorian"
+    ]
+  },
+  {
+    "id": 14,
+    "question": "ما هو السن المحدد للرشد وفقا للتقويم الميلادي؟",
+    "expected_articles": [
+      44
+    ],
+    "reference_answer": "سن الرشد هو إحدى وعشرون سنة ميلادية كاملة.",
+    "answerable": true,
+    "key_facts": [
+      "21",
+      "ميلادية"
+    ]
+  },
+  {
+    "id": 15,
+    "question": "من بلغ سن التمييز ولم يبلغ سن الرشد يكون ماذا؟",
+    "expected_articles": [
+      46
+    ],
+    "reference_answer": "يكون ناقص الأهلية وفقا لما يقرره القانون.",
+    "answerable": true,
+    "key_facts": [
+      "ناقص الأهلية"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Who has full legal capacity to exercise civil rights?",
+    "expected_articles": [
+      44
+    ],
+    "reference_answer": "A person who has reached majority, possesses their mental faculties, and is not under legal disability.",
+    "answerable": true,
+    "key_facts": [
+      "full legal capacity"
+    ]
+  },
+  {
+    "id": 17,
+    "question": "من لم يبلغ السابعة يعتبر فاقدا لماذا؟",
+    "expected_articles": [
+      45
+    ],
+    "reference_answer": "يعتبر فاقدا للتمييز.",
+    "answerable": true,
+    "key_facts": [
+      "7",
+      "فاقدا للتمييز"
+    ]
+  },
+  {
+    "id": 18,
+    "question": "What is the legal status of a person who has not attained the age of seven?",
+    "expected_articles": [
+      45
+    ],
+    "reference_answer": "A person who has not attained the age of seven is considered devoid of discretion.",
+    "answerable": true,
+    "key_facts": [
+      "7",
+      "devoid of discretion"
+    ]
+  },
+  {
+    "id": 19,
+    "question": "ماذا يسمى الشخص الذي بلغ سن الرشد وكان سفيها؟",
+    "expected_articles": [
+      46
+    ],
+    "reference_answer": "يكون ناقص الأهلية وفقا لما يقرره القانون.",
+    "answerable": true,
+    "key_facts": [
+      "ناقص الأهلية",
+      "سفيها"
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Does reaching majority automatically give full legal capacity?",
+    "expected_articles": [
+      44
+    ],
+    "reference_answer": "Not necessarily. The person must have reached majority, possess their mental faculties, and not be under legal disability.",
+    "answerable": true,
+    "key_facts": [
+      "majority",
+      "mental faculties",
+      "legal disability"
+    ]
+  },
+  {
+    "id": 21,
+    "question": "ما هي عقوبة السرقة في قانون العقوبات المصري؟",
+    "expected_articles": [],
+    "reference_answer": "",
+    "answerable": false,
+    "key_facts": []
+  },
+  {
+    "id": 22,
+    "question": "What is the prison sentence for murder under Egyptian law?",
+    "expected_articles": [],
+    "reference_answer": "",
+    "answerable": false,
+    "key_facts": []
+  },
+  {
+    "id": 23,
+    "question": "ما هي ضريبة الدخل المستحقة على الموظف؟",
+    "expected_articles": [],
+    "reference_answer": "",
+    "answerable": false,
+    "key_facts": []
+  },
+  {
+    "id": 24,
+    "question": "What is the current price of gold in Egypt?",
+    "expected_articles": [],
+    "reference_answer": "",
+    "answerable": false,
+    "key_facts": []
+  },
+  {
+    "id": 25,
+    "question": "ما هو رقم هاتف المحكمة المختصة؟",
+    "expected_articles": [],
+    "reference_answer": "",
+    "answerable": false,
+    "key_facts": []
+  }
+]

@@ -1,0 +1,52 @@
+# One vLLM server exposes both models through the OpenAI API:
+#   model "Qwen/Qwen2.5-3B-Instruct"  -> base model (agent planner, baseline)
+#   model "civil-code"                -> base + fine-tuned LoRA adapter
+#
+#   docker compose -f serve/docker-compose.vllm.yml up
+#
+# Requires an NVIDIA GPU and the NVIDIA Container Toolkit.
+# Pin the image tag to the vLLM version you benchmark with, so results are reproducible.
+
+services:
+  vllm:
+    image: vllm/vllm-openai:latest
+    entrypoint: ["vllm", "serve"]
+    command:
+      - Qwen/Qwen2.5-3B-Instruct
+      - --enable-lora
+      - --lora-modules
+      - civil-code=/adapters/final-adapter
+      - --max-lora-rank
+      - "16"
+      - --max-model-len
+      - "8192"
+      - --gpu-memory-utilization
+      - "0.90"
+      - --enable-auto-tool-choice
+      - --tool-call-parser
+      - hermes
+      - --enable-prefix-caching
+    ports:
+      - "8000:8000"
+    volumes:
+      - ../outputs/civil-code-qlora/final-adapter:/adapters/final-adapter:ro
+      - hf_cache:/root/.cache/huggingface
+    environment:
+      HF_TOKEN: ${HF_TOKEN:-}
+    ipc: host
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 20
+      start_period: 120s
+
+volumes:
+  hf_cache:
